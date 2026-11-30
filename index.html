@@ -14,7 +14,10 @@
     <a class="brand" href="./" aria-label="ORBIT home">
       <img src="./assets/orbit.png" width="36" height="36" alt=""> ORBIT
     </a>
-    <a class="nav-link" href="#patch-notes">Patch notes</a>
+    <nav aria-label="On this page">
+      <a class="nav-link" href="#announcements">News</a>
+      <a class="nav-link" href="#patch-notes">Patch notes</a>
+    </nav>
   </header>
   <main>
     <section class="hero frame" aria-labelledby="download-heading">
@@ -32,6 +35,34 @@
         </div>
       </figure>
     </section>
+    <section class="news frame" id="announcements" aria-labelledby="news-heading">
+      <div class="release-layout">
+        <h2 id="news-heading">Announcements</h2>
+        <article class="announcement">
+          <h3>Try the latest ORBIT builds</h3>
+          <p>Join the ORBIT Discord for test builds and update announcements.</p>
+          <a class="discord-link" href="https://discord.gg/byjmZCQU7z">Join the ORBIT Discord</a>
+        </article>
+      </div>
+      <div class="release-layout sneak-peeks">
+        <h2>Upcoming sneak peeks</h2>
+        <div class="peek-list">
+          <article class="peek">
+            <img src="./assets/gamesir-preview.png" width="880" height="638" loading="lazy"
+                 alt="GameSir G7 Pro overlay with a lit direction on the D-pad">
+            <div>
+              <h3>GameSir G7 Pro up close</h3>
+              <p>A closer look at the controller finish and how it shows directional input.</p>
+            </div>
+          </article>
+          <article class="peek upcoming">
+            <h3>Color picking in the Skin Creator</h3>
+            <p>A walkthrough of the inline palette and sampling colors straight from the controller preview.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="releases" id="patch-notes" aria-labelledby="patch-heading">
       <div class="frame release-layout">
         <h2 id="patch-heading">Patch notes</h2>

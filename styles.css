@@ -38,6 +38,7 @@ a:focus-visible, summary:focus-visible {
   text-decoration: none;
 }
 .brand img { border-radius: 9px; }
+.header nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2rem); }
 .nav-link { color: var(--quiet); text-underline-offset: .3em; }
 .nav-link:hover { color: #fff; }
 
@@ -81,6 +82,39 @@ a:focus-visible, summary:focus-visible {
 .preview-screen { aspect-ratio: 1366 / 714; overflow: hidden; border-radius: .72rem; }
 .preview img { display: block; width: 100%; height: auto; }
 
+.news {
+  padding-block: clamp(3rem, 7vw, 6rem);
+  border-top: 1px solid var(--edge);
+}
+.sneak-peeks { margin-top: clamp(2.5rem, 6vw, 4.75rem); }
+.announcement, .peek {
+  padding: clamp(1.1rem, 3vw, 1.6rem);
+  border: 1px solid var(--edge);
+  border-radius: 1rem;
+  background: #1b1b29;
+}
+.announcement h3, .peek h3 { margin: 0; font-size: 1.15rem; }
+.announcement p, .peek p { margin: .4rem 0 0; color: var(--quiet); }
+.discord-link {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: .55rem 1rem;
+  border-radius: .6rem;
+  background: #343268;
+  font-weight: 600;
+  text-decoration: none;
+}
+.discord-link:hover { background: #464386; }
+.peek-list { display: grid; gap: .8rem; }
+.peek {
+  display: grid;
+  grid-template-columns: minmax(6.5rem, 10rem) 1fr;
+  align-items: center;
+  gap: 1.2rem;
+}
+.peek img { display: block; width: 100%; height: auto; }
+.peek.upcoming { display: block; }
+
 .releases {
   padding-block: clamp(3rem, 7vw, 6rem);
   border-top: 1px solid var(--edge);
@@ -91,7 +125,12 @@ a:focus-visible, summary:focus-visible {
   grid-template-columns: minmax(11rem, 1fr) minmax(0, 2fr);
   gap: 2rem;
 }
-.releases h2 { margin: -.2rem 0 0; font-size: clamp(1.75rem, 3vw, 2.45rem); letter-spacing: -.04em; }
+.release-layout h2 {
+  margin: -.2rem 0 0;
+  font-size: clamp(1.75rem, 3vw, 2.45rem);
+  line-height: 1.15;
+  letter-spacing: -.04em;
+}
 .release-list { border-top: 1px solid var(--edge); }
 .release { padding: 1.1rem 0; border-bottom: 1px solid var(--edge); }
 .release-title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem 1rem; }
@@ -104,6 +143,11 @@ a:focus-visible, summary:focus-visible {
   .frame { width: calc(100% - 2.5rem); }
   .hero { grid-template-columns: 1fr; gap: 2.5rem; }
   .release-layout { grid-template-columns: 1fr; gap: 1.25rem; }
+}
+@media (max-width: 28rem) {
+  .header nav { font-size: .9rem; }
+  .peek { grid-template-columns: 1fr; }
+  .peek img { max-width: 10rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .store { transition: none; }
