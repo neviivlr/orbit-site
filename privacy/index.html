@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101019">
+  <meta name="description" content="How ORBIT Overlay uses local input and optional online services.">
+  <title>Privacy | ORBIT Overlay</title>
+  <link rel="canonical" href="https://orbitoverlay.pages.dev/privacy/">
+  <link rel="icon" href="../assets/orbit.png" type="image/png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="header frame">
+    <a class="brand" href="../" aria-label="ORBIT home">
+      <img src="../assets/orbit.png" width="36" height="36" alt=""> ORBIT
+    </a>
+    <nav aria-label="ORBIT">
+      <a class="nav-link" href="../">Download</a>
+      <a class="nav-link" href="./" aria-current="page">Privacy</a>
+    </nav>
+  </header>
+  <main class="policy frame">
+    <h1>Privacy</h1>
+    <p>ORBIT input stays on your device. Core overlays work offline and without an account.</p>
+
+    <h2>Inputs, designs, and OBS</h2>
+    <p>ORBIT reads controller, keyboard, and mouse state through Windows to draw the current overlay. It keeps preferences and saved designs on this PC. Live inputs and media can appear on the desktop or in OBS when you enable those outputs.</p>
+    <p>OBS browser sources run on the local computer and use access tokens. Anything you choose to record or stream is handled by OBS.</p>
+
+    <h2>Community and accounts</h2>
+    <p>Online features let you sign in, share designs, participate in the community, send feedback, and verify your ORBIT plan. Supabase processes account and community data. Discord handles Discord sign-in. ORBIT uses Cloudflare to serve community files and the embedded community page.</p>
+    <p>When you share a design or post a message, the submitted content and public profile details can be shown to other members. Network services receive ordinary connection data such as an IP address. You can turn off Online features in Settings.</p>
+
+    <h2>Music and lyrics</h2>
+    <p>ORBIT reads track information from the Windows media session. Online lyrics searches can send the track, artist, album, and duration to lrc.red, LRCLIB, AMLL, or LiriQo. Imported lyrics are stored locally.</p>
+
+    <h2>News, Discord activity, and diagnostics</h2>
+    <p>ORBIT can load product news from Supabase. Microsoft handles Store installation and updates. Optional Discord activity sends the fixed “Creating overlays” status to the local Discord app.</p>
+    <p>Technical error logs stay on this PC. The in-app privacy notice describes the available settings and how to manage local data.</p>
+
+    <h2>Contact</h2>
+    <p>For access, export, deletion, or other privacy requests about ORBIT Overlay, contact neviivlr at <a href="mailto:neviivlr.development@gmail.com">neviivlr.development@gmail.com</a>.</p>
+  </main>
+  <footer class="footer frame">
+    <span>ORBIT Overlay</span>
+    <a class="nav-link" href="../">Home</a>
+  </footer>
+</body>
+</html>

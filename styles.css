@@ -136,6 +136,30 @@ a:focus-visible, summary:focus-visible {
 .release-title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem 1rem; }
 .release h3, .release summary { margin: 0; font-size: 1.12rem; font-weight: 650; }
 .release p { margin: .5rem 0 0; color: var(--quiet); }
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.25rem 1.75rem;
+  color: var(--quiet);
+  font-size: .92rem;
+}
+.policy {
+  max-width: 46rem;
+  padding-block: clamp(2rem, 8vw, 4.75rem);
+}
+.policy h1 {
+  margin: 0 0 .45rem;
+  font-size: clamp(2.5rem, 7vw, 4rem);
+  line-height: 1.04;
+  letter-spacing: -.05em;
+}
+.policy h2 {
+  margin: 2rem 0 .4rem;
+  font-size: 1.28rem;
+}
+.policy p { margin: .45rem 0 .85rem; color: var(--quiet); }
+.policy a { text-underline-offset: .2em; }
 .release time { font-size: .9rem; color: var(--quiet); }
 .release summary { cursor: pointer; }
 
